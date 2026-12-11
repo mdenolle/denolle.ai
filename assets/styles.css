@@ -457,3 +457,31 @@ a.reversefootnote {
   text-decoration: none;
   margin-left: 0.2em;
 }
+
+/* Markdown tables in posts */
+main table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.5em 0;
+  font-size: 0.95em;
+  display: block;
+  overflow-x: auto;
+}
+
+main th,
+main td {
+  border: 1px solid var(--border);
+  padding: 0.5em 0.75em;
+  text-align: left;
+  vertical-align: top;
+}
+
+main thead th {
+  background: var(--bg-alt);
+  color: var(--text);
+  font-weight: 600;
+}
+
+main tbody tr:nth-child(even) {
+  background: var(--surface);
+}
